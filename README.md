@@ -1,5 +1,3 @@
-## Preview
-
 ![Unitree G1 Handshake](handshake.png)
 
 # Unitree G1 Handshake
