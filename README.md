@@ -1,6 +1,6 @@
 ## Preview
 
-![Unitree G1 Handshake](media/handshake_overview.png)
+![Unitree G1 Handshake](handshake.png)
 
 # Unitree G1 Handshake
 
