@@ -1,3 +1,7 @@
+## Preview
+
+![Unitree G1 Handshake](media/handshake_overview.png)
+
 # Unitree G1 Handshake
 
 MuJoCo simulation of a bilateral handshake between two Unitree G1 robots.
